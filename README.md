@@ -10,14 +10,13 @@ VineBazaar is a full-stack web application built to empower grape farmers in rur
 - 📊 **Admin Dashboard** for Village-Wise Order Monitoring
 - 🛒 **Product Catalog** (Pesticides, Fertilizers, Tools, Seeds)
 - 🧾 **Order History** for Farmers
-- 📨 **Email Notifications** on Order Confirmation
 
 ## 🔧 Tech Stack
 
 | Layer        | Technology          |
 |--------------|---------------------|
-| Frontend     | JSP, HTML, CSS, JavaScript |
-| Backend      | Java, Servlets, JDBC |
+| Frontend     | JSP, HTML, CSS      |
+| Backend      | Java,Servlets, JDBC |
 | Database     | MySQL               |
 | Server       | Apache Tomcat       |
 | Tools        | Eclipse, Git, GitHub |
