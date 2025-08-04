@@ -1,0 +1,9 @@
+eclipse.preferences.version=1
+encoding//src/main/java/com/vinebazaar/dao/OrderDAO.java=UTF-8
+encoding//src/main/java/com/vinebazaar/servlet/admin/AdminLoginServlet.java=UTF-8
+encoding//src/main/java/com/vinebazaar/servlet/admin/AdminOrderServlet.java=UTF-8
+encoding//src/main/java/com/vinebazaar/servlet/warehouse/DispatchOrderServlet.java=UTF-8
+encoding//src/main/java/com/vinebazaar/servlet/warehouse/WarehouseLoginServlet.java=UTF-8
+encoding//src/main/java/com/vinebazaar/servlet/warehouse/WarehouseOrderServlet.java=UTF-8
+encoding//src/main/webapp/warehouse_orders.jsp=UTF-8
+encoding/<project>=windows-1252

@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+   background-image: url('../images/newback.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+/* Login box: wider and less tall */
+.auth-container {
+    width: 40%;                         /* use percentage instead of max-width */
+    max-width: 1000px;                  /* allow very wide if screen permits */
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 1rem 3rem;                 /* extra horizontal padding */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-sizing: border-box;
+}
+
+
+
+.auth-container h2 {
+    color: #4B1248;
+    margin-bottom: 1.2rem;
+    text-align: center;
+}
+
+.auth-container label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: black;
+}
+
+.auth-container input[type="text"],
+.auth-container input[type="password"],
+.auth-container input[type="submit"] {
+    width: 100%;
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+}
+
+.auth-container input[type="submit"] {
+    background-color: #4B1248;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.auth-container input[type="submit"]:hover {
+    background-color: #6a1b9a;
+}
+
+.auth-container .signup-link {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.auth-container .signup-link a {
+    color: #4B1248;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-container .signup-link a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    color: black;
+    font-size: 14px;
+}
